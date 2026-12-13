@@ -22,3 +22,5 @@ jobs:
         run: java -cp out Main
       - name: Comprobar el total
         run: java -cp out Main | grep "55[.,]00"
+      - name: Comprobar el descuento
+        run: java -cp out Main | grep -qE "49[.,]50"
